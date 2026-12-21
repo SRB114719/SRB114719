@@ -2,26 +2,67 @@
   <img src="assets/orbital-banner.webp" width="100%" alt="ORBITAL — Space-themed profile banner" />
 </div>
 
-<h1 align="center">ORBITAL</h1>
+<div align="center">
+  <img
+    src="assets/intro/mission-console.svg"
+    width="100%"
+    alt="ORBITAL — Exploring ideas. Building projects. Growing through code. | 01 / EXPLORE: Ideas & Experiments | 02 / BUILD: Projects & Code"
+  />
+</div>
 
-<p align="center">
-  <em>Exploring ideas. Building projects. Growing through code.</em>
-</p>
+<div align="center">
+  <img
+    src="assets/headers/about-header.svg"
+    width="100%"
+    alt="[ SYS.01 // ABOUT ME ]"
+  />
+</div>
 
-<p align="center">
-  A Computer Engineering student documenting experiments, projects, and the journey of turning ideas into reality.
-</p>
----
+<table>
+  <tr>
+    <td width="64%" valign="middle">
+      <img
+        src="assets/about/about-panel.svg"
+        width="580"
+        alt="About Me — Hi, I’m Shravani Bhogle, a Computer Engineering student who enjoys exploring new technologies, building projects, and learning by doing. This space is a collection of my experiments, ideas, and progress as I turn curiosity into code."
+      />
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img
+        src="assets/about/launch-bay-top.svg"
+        width="330"
+        alt="Launch Bay Header — BAY.01 // LAUNCH.PAD"
+      /><br />
+      <img
+        src="https://raw.githubusercontent.com/SRB114719/SRB114719/main/assets/orbital-launch.gif"
+        width="330"
+        alt="ORBITAL — Animated rocket launch"
+      /><br />
+      <img
+        src="assets/about/launch-bay-bottom.svg"
+        width="330"
+        alt="Launch Bay Telemetry — PAD_01 // ASCENT"
+      />
+    </td>
+  </tr>
+</table>
 
-<h2 align="center">⚙️ TECHNOLOGIES & TOOLS</h2>
+<div align="center">
+  <img
+    src="assets/headers/tech-header.svg"
+    width="100%"
+    alt="[ SYS.02 // TECHNOLOGIES & TOOLS ]"
+  />
+</div>
 
+<div align="center">
+  <img src="assets/tech/tech-panel.svg" width="100%" alt="ORBITAL — Technologies & Tools Console: Programming Languages (Python, SQL), Frameworks & Testing (FastAPI, pytest, Playwright), Development Tools (Git, GitHub)" />
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-17152B?style=for-the-badge&logo=python&logoColor=B9A5FF" />
-  <img src="https://img.shields.io/badge/SQL-17152B?style=for-the-badge&logo=postgresql&logoColor=9EDCFF" />
-  <img src="https://img.shields.io/badge/FastAPI-17152B?style=for-the-badge&logo=fastapi&logoColor=75E6DA" />
-  <img src="https://img.shields.io/badge/Pytest-17152B?style=for-the-badge&logo=pytest&logoColor=B9A5FF" />
-  <img src="https://img.shields.io/badge/Playwright-17152B?style=for-the-badge&logo=playwright&logoColor=75E6DA" />
-  <img src="https://img.shields.io/badge/Git-17152B?style=for-the-badge&logo=git&logoColor=9EDCFF" />
-  <img src="https://img.shields.io/badge/GitHub-17152B?style=for-the-badge&logo=github&logoColor=B9A5FF" />
-</p>
+<div align="center">
+  <img
+    src="assets/footer/orbital-footer.svg"
+    width="100%"
+    alt="ORBITAL // END OF TRANSMISSION — System Online | Mission Continues"
+  />
+</div>

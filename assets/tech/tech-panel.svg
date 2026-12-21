@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" width="900" height="284" role="img" aria-labelledby="panelTitle panelDesc">
+  <title id="panelTitle">ORBITAL — Technologies &amp; Tools Control Console</title>
+  <desc id="panelDesc">Spacecraft control console panel grouping Python and SQL under Programming Languages; FastAPI, pytest, and Playwright under Frameworks and Testing; and Git and GitHub under Development Tools.</desc>
+
+  <defs>
+    <!-- Base Midnight Navy & Nebula Atmosphere matching orbital-banner.webp -->
+    <linearGradient id="bgHull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B131F" />
+      <stop offset="52%" stop-color="#0D1624" />
+      <stop offset="100%" stop-color="#13182D" />
+    </linearGradient>
+
+    <radialGradient id="lavenderNebula" cx="86%" cy="52%" r="46%">
+      <stop offset="0%" stop-color="#B9A5FF" stop-opacity="0.13" />
+      <stop offset="55%" stop-color="#282849" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D1624" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanThruster" cx="14%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#75E6DA" stop-opacity="0.09" />
+      <stop offset="60%" stop-color="#15293B" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B131F" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141E30" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#0E1625" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="baySurface" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#141D31" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#0F1828" stop-opacity="0.72" />
+    </linearGradient>
+
+    <!-- Subtle Tactical Coordinate Grid -->
+    <pattern id="techGrid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M 45 0 L 0 0 0 45" fill="none" stroke="#24354C" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Console Hull -->
+  <rect x="1" y="1" width="898" height="282" rx="8" fill="url(#bgHull)" stroke="#2A3C55" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="282" rx="8" fill="url(#lavenderNebula)" />
+  <rect x="1" y="1" width="898" height="282" rx="8" fill="url(#cyanThruster)" />
+  <rect x="12" y="12" width="876" height="260" rx="4" fill="url(#techGrid)" />
+
+  <!-- Subtle Starfield / Telemetry Crosshairs (+) -->
+  <path d="M86.5 45h7M90 41.5v7 M266.5 90h7M270 86.5v7 M491.5 45h7M495 41.5v7 M716.5 90h7M720 86.5v7 M806.5 90h7M810 86.5v7 M266.5 180h7M270 176.5v7 M716.5 225h7M720 221.5v7 M851.5 225h7M855 221.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.55" />
+
+  <!-- Subtle Decorative Orbital Arc (echoing banner star-chart trajectory) -->
+  <path d="M 745 14 A 240 240 0 0 1 835 270" fill="none" stroke="#4D6382" stroke-width="0.9" stroke-dasharray="4 5" stroke-opacity="0.35" />
+
+  <!-- Inner Technical Frame Border & Center Axis Ticks -->
+  <rect x="12" y="12" width="876" height="260" rx="3" fill="none" stroke="#3D5270" stroke-width="1" stroke-opacity="0.75" />
+  <g stroke="#6D86A8" stroke-width="1.2" stroke-opacity="0.8">
+    <line x1="450" y1="8" x2="450" y2="16" />
+    <line x1="450" y1="268" x2="450" y2="276" />
+    <line x1="8" y1="142" x2="16" y2="142" />
+    <line x1="884" y1="142" x2="892" y2="142" />
+  </g>
+
+  <!-- Corner HUD Reticle Brackets -->
+  <g fill="none" stroke="#9EDCFF" stroke-width="1.6" stroke-opacity="0.85">
+    <path d="M 12 28 L 12 12 L 28 12" />
+    <path d="M 872 12 L 888 12 L 888 28" />
+    <path d="M 12 256 L 12 272 L 28 272" />
+    <path d="M 872 272 L 888 272 L 888 256" />
+  </g>
+
+  <!-- Top Telemetry Header Strip -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.4">
+    <text x="26" y="32" fill="#9EDCFF" fill-opacity="0.9">[SYS.02 // TECH.CONSOLE]</text>
+    <line x1="226" y1="28" x2="704" y2="28" stroke="#2D405B" stroke-width="1" stroke-dasharray="3 5" />
+    <circle cx="726" cy="28" r="3" fill="#75E6DA" />
+    <circle cx="726" cy="28" r="5.5" fill="none" stroke="#75E6DA" stroke-width="0.8" stroke-opacity="0.45" />
+    <text x="874" y="32" text-anchor="end" fill="#8EA4C0">TELEMETRY: <tspan fill="#75E6DA">NOMINAL</tspan></text>
+  </g>
+  <line x1="24" y1="41" x2="876" y2="41" stroke="#26374E" stroke-width="1" />
+
+  <!-- ======================================================================= -->
+  <!-- ROW 1: PROGRAMMING LANGUAGES (Python, SQL)                              -->
+  <!-- ======================================================================= -->
+  <g transform="translate(0, 52)">
+    <!-- Category Label Bay -->
+    <rect x="26" y="4" width="246" height="54" rx="4" fill="url(#baySurface)" stroke="#2F425E" stroke-width="1" />
+    <rect x="26" y="4" width="3.5" height="54" rx="1.5" fill="#B9A5FF" />
+    <text x="42" y="23" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#B9A5FF" fill-opacity="0.88">SEC_01 // CORE</text>
+    <text x="42" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2" fill="#EAF2FC">Programming Languages</text>
+
+    <!-- Bus Connector -->
+    <line x1="272" y1="31" x2="294" y2="31" stroke="#3D5373" stroke-width="1.2" />
+    <circle cx="283" cy="31" r="2" fill="#B9A5FF" />
+
+    <!-- Module 1.1: Python -->
+    <g transform="translate(294, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#3B4D71" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#B9A5FF" stroke-width="1.4" stroke-opacity="0.8" />
+      <circle cx="171" cy="11" r="2.2" fill="#B9A5FF" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#2D3E5C" stroke-width="1" />
+      <!-- Python Two-Tone Official Vector Logo (24x24 scaled cleanly to 22x22 at x=18, y=16) -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <path fill="#9EDCFF" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095" />
+        <path fill="#B9A5FF" d="M18.418 6.119v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.3" fill="#F2F7FD">Python</text>
+    </g>
+
+    <!-- Module 1.2: SQL -->
+    <g transform="translate(492, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#38506E" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#9EDCFF" stroke-width="1.4" stroke-opacity="0.8" />
+      <circle cx="171" cy="11" r="2.2" fill="#9EDCFF" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#2B405B" stroke-width="1" />
+      <!-- SQL 3-Tier Database Cylinder Logo (24x24 scaled cleanly to 22x22 at x=18, y=16) -->
+      <g transform="translate(18, 16) scale(0.9167)" fill="none" stroke="#9EDCFF" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="5" rx="8" ry="3.1" fill="#9EDCFF" fill-opacity="0.22" />
+        <path d="M4 5v14c0 1.71 3.58 3.1 8 3.1s8-1.39 8-3.1V5" />
+        <path d="M4 9.67c0 1.71 3.58 3.1 8 3.1s8-1.39 8-3.1" />
+        <path d="M4 14.33c0 1.71 3.58 3.1 8 3.1s8-1.39 8-3.1" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.5" fill="#F2F7FD">SQL</text>
+    </g>
+
+    <!-- Subtle Console Telemetry Trace in Open Slot -->
+    <line x1="692" y1="31" x2="778" y2="31" stroke="#283A52" stroke-width="1" stroke-dasharray="3 4" />
+    <text x="874" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#5D7494" fill-opacity="0.75">[01 // DATA]</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- ROW 2: FRAMEWORKS & TESTING (FastAPI, pytest, Playwright)               -->
+  <!-- ======================================================================= -->
+  <g transform="translate(0, 124)">
+    <!-- Category Label Bay -->
+    <rect x="26" y="4" width="246" height="54" rx="4" fill="url(#baySurface)" stroke="#2E465E" stroke-width="1" />
+    <rect x="26" y="4" width="3.5" height="54" rx="1.5" fill="#75E6DA" />
+    <text x="42" y="23" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#75E6DA" fill-opacity="0.9">SEC_02 // API &amp; QA</text>
+    <text x="42" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2" fill="#EAF2FC">Frameworks &amp; Testing</text>
+
+    <!-- Bus Connector -->
+    <line x1="272" y1="31" x2="294" y2="31" stroke="#3D5373" stroke-width="1.2" />
+    <circle cx="283" cy="31" r="2" fill="#75E6DA" />
+
+    <!-- Module 2.1: FastAPI -->
+    <g transform="translate(294, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#33536A" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#75E6DA" stroke-width="1.4" stroke-opacity="0.85" />
+      <circle cx="171" cy="11" r="2.2" fill="#75E6DA" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#264356" stroke-width="1" />
+      <!-- FastAPI Official Vector Logo -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <path fill="#75E6DA" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.3" fill="#F2F7FD">FastAPI</text>
+    </g>
+
+    <!-- Module 2.2: pytest -->
+    <g transform="translate(492, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#3B4D71" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#B9A5FF" stroke-width="1.4" stroke-opacity="0.85" />
+      <circle cx="171" cy="11" r="2.2" fill="#B9A5FF" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#2D3E5C" stroke-width="1" />
+      <!-- pytest Official 4-Column Vector Mark (Multi-Accent ORBITAL Harmonic Palette) -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <!-- Column 1 (Sky Cyan) -->
+        <path fill="#9EDCFF" d="M2.6152 0v.8867h3.8399V0zm0 4.7422V24H6.455V4.7422z" />
+        <!-- Column 2 (Icy Aqua) -->
+        <path fill="#75E6DA" d="M7.6367 0v.8867h3.8418V0zm0 4.7422V20.543h3.8418V4.7422z" />
+        <!-- Column 3 (Lavender) -->
+        <path fill="#B9A5FF" d="M12.5937 0v.8867h3.8418V0zm0 4.7422V15.291h3.8497V4.7422z" />
+        <!-- Column 4 (Starlight Ice) -->
+        <path fill="#DCEBFF" d="M17.5293 0v.8867h3.8418V0zm0 4.7422v6.4941h3.8418V4.7422z" />
+        <!-- Crossbar -->
+        <path fill="#EAF2FC" d="M2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356z" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.3" fill="#F2F7FD">pytest</text>
+    </g>
+
+    <!-- Module 2.3: Playwright -->
+    <g transform="translate(690, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#33536A" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#75E6DA" stroke-width="1.4" stroke-opacity="0.85" />
+      <circle cx="171" cy="11" r="2.2" fill="#75E6DA" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#264356" stroke-width="1" />
+      <!-- Playwright Official Dual-Mask Vector Logo -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <path fill="#B9A5FF" d="M8.57 18.23c-4.749 1.279-7.261-4.224-8.021-7.08C.197 9.831.044 8.832.003 8.188c-.047-.73.455-.52 1.415-.354.677.118 2.3.261 4.308-.28a11.3 11.3 0 0 0 2.41-.956q-.087.295-.17.61c-.433 1.618-.827 4.055-.632 6.426-1.976.732-2.267 2.423-2.267 2.423l2.524-.715c.227 1.002.6 1.987 1.15 2.838zm-4.188-6.298c1.265-.333 1.363-1.631 1.363-1.631l-3.374.888s.745 1.076 2.01.743Z" />
+        <path fill="#75E6DA" d="M23.996 7.462c-.056.837-.257 2.135-.716 3.85-.995 3.715-4.27 10.874-10.42 9.227-6.15-1.65-5.407-9.487-4.412-13.201.46-1.716.934-2.94 1.305-3.694.42-.853.846-.289 1.815.523.684.573 2.41 1.791 5.011 2.488s4.706.506 5.583.352c1.245-.219 1.897-.494 1.834.455m-9.807 3.863s-.127-1.819-1.773-2.286c-1.644-.467-2.613 1.04-2.613 1.04Zm4.058 4.539l-7.769-2.172s.446 2.306 3.338 3.153c2.862.836 4.43-.98 4.43-.981Zm2.701-2.51s-.13-1.818-1.773-2.286c-1.644-.469-2.612 1.038-2.612 1.038Z" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="0.2" fill="#F2F7FD">Playwright</text>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- ROW 3: DEVELOPMENT TOOLS (Git, GitHub)                                  -->
+  <!-- ======================================================================= -->
+  <g transform="translate(0, 196)">
+    <!-- Category Label Bay -->
+    <rect x="26" y="4" width="246" height="54" rx="4" fill="url(#baySurface)" stroke="#2F4460" stroke-width="1" />
+    <rect x="26" y="4" width="3.5" height="54" rx="1.5" fill="#9EDCFF" />
+    <text x="42" y="23" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#9EDCFF" fill-opacity="0.9">SEC_03 // WORKFLOW</text>
+    <text x="42" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.2" fill="#EAF2FC">Development Tools</text>
+
+    <!-- Bus Connector -->
+    <line x1="272" y1="31" x2="294" y2="31" stroke="#3D5373" stroke-width="1.2" />
+    <circle cx="283" cy="31" r="2" fill="#9EDCFF" />
+
+    <!-- Module 3.1: Git -->
+    <g transform="translate(294, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#38506E" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#9EDCFF" stroke-width="1.4" stroke-opacity="0.85" />
+      <circle cx="171" cy="11" r="2.2" fill="#9EDCFF" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#2B405B" stroke-width="1" />
+      <!-- Git Official Branching Diamond Logo -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <path fill="#9EDCFF" d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.3" fill="#F2F7FD">Git</text>
+    </g>
+
+    <!-- Module 3.2: GitHub -->
+    <g transform="translate(492, 4)">
+      <rect x="0" y="0" width="184" height="54" rx="5" fill="url(#cardSurface)" stroke="#3B4D71" stroke-width="1.1" />
+      <path d="M 0 10 L 0 4 Q 0 0 4 0 L 10 0" fill="none" stroke="#B9A5FF" stroke-width="1.4" stroke-opacity="0.85" />
+      <circle cx="171" cy="11" r="2.2" fill="#B9A5FF" fill-opacity="0.85" />
+      <rect x="11" y="9" width="36" height="36" rx="6" fill="#0B1220" stroke="#2D3E5C" stroke-width="1" />
+      <!-- GitHub Official Octocat Vector Logo -->
+      <g transform="translate(18, 16) scale(0.9167)">
+        <path fill="#C6B6FF" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+      </g>
+      <text x="59" y="33" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="0.3" fill="#F2F7FD">GitHub</text>
+    </g>
+
+    <!-- Subtle Console Telemetry Trace in Open Slot -->
+    <line x1="692" y1="31" x2="786" y2="31" stroke="#283A52" stroke-width="1" stroke-dasharray="3 4" />
+    <text x="874" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" letter-spacing="1.2" fill="#5D7494" fill-opacity="0.75">[03 // VCS]</text>
+  </g>
+</svg>

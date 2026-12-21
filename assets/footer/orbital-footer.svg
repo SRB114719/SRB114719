@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 88" width="900" height="88" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">ORBITAL — End of Transmission Status Footer</title>
+  <desc id="footerDesc">ORBITAL mission-control status bar footer: End of transmission, system online, mission continues, with active telemetry waveform.</desc>
+
+  <defs>
+    <!-- Matched Midnight Navy Hull Palette from existing ORBITAL console panels -->
+    <linearGradient id="ftrHull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B131F" />
+      <stop offset="52%" stop-color="#0D1624" />
+      <stop offset="100%" stop-color="#13182D" />
+    </linearGradient>
+
+    <radialGradient id="ftrCyanGlow" cx="18%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#75E6DA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B131F" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="ftrLavGlow" cx="82%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#B9A5FF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#13182D" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Travelling Perimeter Border Highlight Gradient -->
+    <linearGradient id="borderTraceGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9EDCFF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#75E6DA" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#B9A5FF" stop-opacity="0.85" />
+    </linearGradient>
+
+    <!-- Scanning Cyan Divider Light Beam -->
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9EDCFF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#9EDCFF" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#75E6DA" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#B9A5FF" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#B9A5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Subtle Tactical Coordinate Grid (45x45 matching tech-panel & mission-console) -->
+    <pattern id="ftrGrid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M 45 0 L 0 0 0 45" fill="none" stroke="#24354C" stroke-width="0.75" stroke-opacity="0.42" />
+    </pattern>
+
+    <!-- Clip Paths for Chamfered Inner Grid & Horizontal Divider Scan -->
+    <clipPath id="innerHullClip">
+      <polygon points="14,8 886,8 891,13 891,75 886,80 14,80 9,75 9,13" />
+    </clipPath>
+
+    <clipPath id="dividerScanClip">
+      <rect x="24" y="41" width="852" height="6" />
+    </clipPath>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- CHAMFERED OUTER CONSOLE HULL & SUBTLE TRAVELING BORDER HIGHLIGHT        -->
+  <!-- ======================================================================= -->
+  <polygon
+    points="8,1 892,1 899,8 899,80 892,87 8,87 1,80 1,8"
+    fill="url(#ftrHull)"
+    stroke="#2A3C55"
+    stroke-width="1.2"
+  />
+  <polygon points="8,1 892,1 899,8 899,80 892,87 8,87 1,80 1,8" fill="url(#ftrCyanGlow)" />
+  <polygon points="8,1 892,1 899,8 899,80 892,87 8,87 1,80 1,8" fill="url(#ftrLavGlow)" />
+
+  <!-- Soft Border Highlight Gliding Slowly Around Chamfered Frame -->
+  <path
+    d="M 8,1 L 892,1 L 899,8 L 899,80 L 892,87 L 8,87 L 1,80 L 1,8 Z"
+    pathLength="1000"
+    fill="none"
+    stroke="url(#borderTraceGrad)"
+    stroke-width="1.35"
+    stroke-opacity="0.65"
+    stroke-linecap="round"
+    stroke-dasharray="120 880"
+    stroke-dashoffset="160"
+  >
+    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="18s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Coordinate Grid Inside Inner Chamfered Frame -->
+  <rect x="9" y="8" width="882" height="72" fill="url(#ftrGrid)" clip-path="url(#innerHullClip)" />
+
+  <!-- Inner Technical Frame Border -->
+  <polygon
+    points="14,8 886,8 891,13 891,75 886,80 14,80 9,75 9,13"
+    fill="none"
+    stroke="#3D5270"
+    stroke-width="0.95"
+    stroke-opacity="0.75"
+  />
+
+  <!-- Center Top/Bottom/Side Axis Ticks -->
+  <g stroke="#6D86A8" stroke-width="1.15" stroke-opacity="0.8">
+    <line x1="450" y1="1" x2="450" y2="8" />
+    <line x1="450" y1="80" x2="450" y2="87" />
+    <line x1="1" y1="44" x2="9" y2="44" />
+    <line x1="891" y1="44" x2="899" y2="44" />
+  </g>
+
+  <!-- Angular Chamfered Corner Reticle Markings -->
+  <g fill="none" stroke="#9EDCFF" stroke-width="1.55" stroke-opacity="0.86">
+    <path d="M 9 22 L 9 13 L 14 8 L 25 8" />
+    <path d="M 875 8 L 886 8 L 891 13 L 891 22" />
+  </g>
+  <g fill="none" stroke="#B9A5FF" stroke-width="1.55" stroke-opacity="0.84">
+    <path d="M 9 66 L 9 75 L 14 80 L 25 80" />
+    <path d="M 875 80 L 886 80 L 891 75 L 891 66" />
+  </g>
+
+  <!-- Subtle Background Crosshairs (+) -->
+  <path d="M356.5 26h6M359.5 23v6 M537.5 26h6M540.5 23v6" fill="none" stroke="#536B8A" stroke-width="0.95" stroke-opacity="0.55" />
+
+  <!-- ======================================================================= -->
+  <!-- UPPER DECK: ◈ ORBITAL // END OF TRANSMISSION        ● SYSTEM ONLINE     -->
+  <!-- ======================================================================= -->
+
+  <!-- Geometric Diamond Emblem (◈) -->
+  <g transform="translate(31, 25.5)">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#0B1220" stroke="#9EDCFF" stroke-width="1.25" />
+    <polygon points="0,-2.4 2.4,0 0,2.4 -2.4,0" fill="#75E6DA" />
+  </g>
+
+  <!-- Upper Left Transmission Title -->
+  <text
+    x="45"
+    y="29.5"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+    font-size="11.5"
+    font-weight="700"
+    letter-spacing="1.5"
+    fill="#F2F7FD"
+  >ORBITAL <tspan fill="#B9A5FF">//</tspan> <tspan fill="#9EDCFF">END OF TRANSMISSION</tspan></text>
+
+  <!-- Upper Center Muted Downlink Coordinate -->
+  <text
+    x="450"
+    y="29"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace"
+    font-size="9.5"
+    letter-spacing="1.3"
+    fill="#5D7494"
+    fill-opacity="0.85"
+  >CH_00 // DOWNLINK.LOCK</text>
+
+  <line x1="554" y1="25.5" x2="730" y2="25.5" stroke="#2B3E58" stroke-width="1" stroke-dasharray="3 5" />
+
+  <!-- Upper Right Pulsing System Online Indicator -->
+  <g>
+    <circle cx="750" cy="25.5" r="2.8" fill="#75E6DA" />
+    <circle cx="750" cy="25.5" r="5.6" fill="none" stroke="#75E6DA" stroke-width="0.9" stroke-opacity="0.5">
+      <animate attributeName="stroke-opacity" values="0.22;0.78;0.22" dur="4.2s" repeatCount="indefinite" />
+      <animate attributeName="r" values="5.0;6.2;5.0" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <text
+      x="874"
+      y="29.5"
+      text-anchor="end"
+      font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+      font-size="11"
+      letter-spacing="1.4"
+      fill="#8EA4C0"
+    >SYSTEM <tspan fill="#75E6DA" font-weight="600">ONLINE</tspan></text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- CENTER HORIZONTAL DIVIDER WITH SLOW SCANNING CYAN LIGHT                 -->
+  <!-- ======================================================================= -->
+  <line x1="24" y1="44" x2="876" y2="44" stroke="#263850" stroke-width="1.05" />
+  <g stroke="#567091" stroke-width="1.1">
+    <line x1="24" y1="41.5" x2="24" y2="46.5" />
+    <line x1="450" y1="42" x2="450" y2="46" />
+    <line x1="876" y1="41.5" x2="876" y2="46.5" />
+  </g>
+
+  <!-- Thin Cyan/Lavender Light Beam Scanning Across Divider -->
+  <g clip-path="url(#dividerScanClip)">
+    <rect x="380" y="43.1" width="140" height="1.8" rx="0.9" fill="url(#scanBeam)">
+      <animate attributeName="x" values="-150;890" dur="9.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- LOWER DECK: [ MISSION CONTINUES ]                     ▂ ▃ ▅ ▆ ▅ ▃ ▂     -->
+  <!-- ======================================================================= -->
+
+  <!-- Left Terminal Pill: [ MISSION CONTINUES ] -->
+  <g transform="translate(24, 51)">
+    <rect x="0" y="0" width="194" height="22" rx="3" fill="#0B1220" fill-opacity="0.9" stroke="#364B68" stroke-width="0.95" />
+    <rect x="0" y="0" width="2.8" height="22" rx="1.2" fill="#B9A5FF" />
+    <text
+      x="98.5"
+      y="14.8"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+      font-size="10.5"
+      font-weight="700"
+      letter-spacing="1.4"
+      fill="#EAF2FC"
+    ><tspan fill="#B9A5FF">[</tspan> MISSION CONTINUES <tspan fill="#B9A5FF">]</tspan></text>
+  </g>
+
+  <!-- Minimal ASCII-Inspired Terminal EOF Prompt & Gentle Breathing Cursor -->
+  <text
+    x="230"
+    y="65.5"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace"
+    font-size="9.5"
+    letter-spacing="1.2"
+    fill="#5D7494"
+  >// LOG.EOF</text>
+  <rect x="303" y="56.5" width="5" height="9.5" rx="0.8" fill="#75E6DA" fill-opacity="0.55">
+    <animate attributeName="fill-opacity" values="0.20;0.70;0.20" dur="3.4s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Lower Center Coordinate Signature -->
+  <g>
+    <line x1="344" y1="62" x2="372" y2="62" stroke="#2D415C" stroke-width="1" />
+    <text
+      x="450"
+      y="65.5"
+      text-anchor="middle"
+      font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace"
+      font-size="9.5"
+      letter-spacing="1.3"
+      fill="#667E9F"
+    >ORBIT.STABLE // 0x7F</text>
+    <line x1="528" y1="62" x2="556" y2="62" stroke="#2D415C" stroke-width="1" />
+  </g>
+
+  <line x1="572" y1="62" x2="722" y2="62" stroke="#25364D" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Lower Right Animated Equalizer / Telemetry Waveform -->
+  <text
+    x="806"
+    y="65.5"
+    text-anchor="end"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace"
+    font-size="9.5"
+    letter-spacing="1.1"
+    fill="#5D7494"
+  >SIG.WAVE</text>
+
+  <g transform="translate(816, 51)">
+    <rect x="0" y="0" width="58" height="22" rx="3" fill="#0B1220" fill-opacity="0.92" stroke="#344B67" stroke-width="0.95" />
+    <!-- 7 Telemetry Waveform Bars (Bottom anchored at y=18.5; static heights form ▂ ▃ ▅ ▆ ▅ ▃ ▂) -->
+    <rect x="6.5" y="13.5" width="3.2" height="5" rx="0.9" fill="#9EDCFF" fill-opacity="0.88">
+      <animate attributeName="y" values="13.5;9.5;14.5;13.5" dur="3.1s" repeatCount="indefinite" />
+      <animate attributeName="height" values="5;9;4;5" dur="3.1s" repeatCount="indefinite" />
+    </rect>
+    <rect x="13.3" y="10.5" width="3.2" height="8" rx="0.9" fill="#75E6DA" fill-opacity="0.9">
+      <animate attributeName="y" values="10.5;14.0;7.5;10.5" dur="2.7s" repeatCount="indefinite" />
+      <animate attributeName="height" values="8;4.5;11;8" dur="2.7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="20.1" y="7.5" width="3.2" height="11" rx="0.9" fill="#B9A5FF" fill-opacity="0.9">
+      <animate attributeName="y" values="7.5;12.5;5.5;7.5" dur="3.5s" repeatCount="indefinite" />
+      <animate attributeName="height" values="11;6;13;11" dur="3.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="26.9" y="5.0" width="3.2" height="13.5" rx="0.9" fill="#75E6DA" fill-opacity="0.95">
+      <animate attributeName="y" values="5.0;10.5;4.0;5.0" dur="2.9s" repeatCount="indefinite" />
+      <animate attributeName="height" values="13.5;8;14.5;13.5" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+    <rect x="33.7" y="7.5" width="3.2" height="11" rx="0.9" fill="#B9A5FF" fill-opacity="0.9">
+      <animate attributeName="y" values="7.5;4.5;12.0;7.5" dur="3.7s" repeatCount="indefinite" />
+      <animate attributeName="height" values="11;14;6.5;11" dur="3.7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="40.5" y="10.5" width="3.2" height="8" rx="0.9" fill="#75E6DA" fill-opacity="0.9">
+      <animate attributeName="y" values="10.5;6.5;13.5;10.5" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="height" values="8;12;5;8" dur="2.6s" repeatCount="indefinite" />
+    </rect>
+    <rect x="47.3" y="13.5" width="3.2" height="5" rx="0.9" fill="#9EDCFF" fill-opacity="0.88">
+      <animate attributeName="y" values="13.5;8.5;14.5;13.5" dur="3.3s" repeatCount="indefinite" />
+      <animate attributeName="height" values="5;10;4;5" dur="3.3s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>

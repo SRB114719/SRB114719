@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 30" width="320" height="30" role="img" aria-label="Launch Bay Telemetry Footer">
+  <defs>
+    <linearGradient id="bayBotBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C1421" />
+      <stop offset="50%" stop-color="#101624" />
+      <stop offset="100%" stop-color="#13192C" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Lower Bezel -->
+  <rect x="1" y="1" width="318" height="28" rx="5" fill="url(#bayBotBg)" stroke="#2A3C55" stroke-width="1.2" />
+  <rect x="7" y="5" width="306" height="20" rx="2" fill="none" stroke="#384D6B" stroke-width="0.9" stroke-opacity="0.7" />
+
+  <!-- Bottom Center Axis Tick -->
+  <line x1="160" y1="23" x2="160" y2="29" stroke="#6D86A8" stroke-width="1.2" stroke-opacity="0.8" />
+
+  <!-- Angular Bottom Corner Reticle Brackets -->
+  <g fill="none" stroke="#B9A5FF" stroke-width="1.6" stroke-opacity="0.85">
+    <path d="M 7 14 L 7 25 L 19 25" />
+    <path d="M 301 25 L 313 25 L 313 14" />
+  </g>
+
+  <!-- Launch Bay Footer Telemetry -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#6D85A3" fill-opacity="0.88">
+    <text x="18" y="18.5">PAD_01 // ASCENT</text>
+    <line x1="142" y1="15" x2="200" y2="15" stroke="#283A52" stroke-width="1" stroke-dasharray="3 4" />
+    <text x="302" y="18.5" text-anchor="end" fill="#B9A5FF" fill-opacity="0.85">[THRUST: OK]</text>
+  </g>
+</svg>

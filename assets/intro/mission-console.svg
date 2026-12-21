@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="missionTitle missionDesc">
+  <title id="missionTitle">ORBITAL — Mission Console</title>
+  <desc id="missionDesc">ORBITAL onboard mission console: Exploring ideas. Building projects. Growing through code. Mission status: Mission in progress. 01 / EXPLORE — Ideas &amp; Experiments. 02 / BUILD — Projects &amp; Code.</desc>
+
+  <defs>
+    <!-- Matched Midnight Navy & Nebula Palette from assets/tech/tech-panel.svg -->
+    <linearGradient id="bgHull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B131F" />
+      <stop offset="52%" stop-color="#0D1624" />
+      <stop offset="100%" stop-color="#13182D" />
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="42%" r="44%">
+      <stop offset="0%" stop-color="#1B2845" stop-opacity="0.42" />
+      <stop offset="60%" stop-color="#141C34" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0D1624" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="lavenderNebula" cx="85%" cy="30%" r="46%">
+      <stop offset="0%" stop-color="#B9A5FF" stop-opacity="0.11" />
+      <stop offset="60%" stop-color="#282849" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0D1624" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cyanThruster" cx="15%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#75E6DA" stop-opacity="0.08" />
+      <stop offset="60%" stop-color="#15293B" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0B131F" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft Readability Vignette shielding ORBITAL title from crossing orbit arcs -->
+    <radialGradient id="titleShield" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0D1625" stop-opacity="0.92" />
+      <stop offset="62%" stop-color="#0D1625" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#0D1625" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="focusSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141E30" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#0E1625" stop-opacity="0.94" />
+    </linearGradient>
+
+    <!-- Subtle Tactical Coordinate Grid (45x45 matching tech-panel.svg & about-panel.svg) -->
+    <pattern id="techGrid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M 45 0 L 0 0 0 45" fill="none" stroke="#24354C" stroke-width="0.75" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Console Hull -->
+  <rect x="1" y="1" width="898" height="228" rx="8" fill="url(#bgHull)" stroke="#2A3C55" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="228" rx="8" fill="url(#centerGlow)" />
+  <rect x="1" y="1" width="898" height="228" rx="8" fill="url(#lavenderNebula)" />
+  <rect x="1" y="1" width="898" height="228" rx="8" fill="url(#cyanThruster)" />
+  <rect x="12" y="12" width="876" height="206" rx="4" fill="url(#techGrid)" />
+
+  <!-- Sparse Starfield -->
+  <g fill-opacity="0.72">
+    <circle cx="68" cy="64" r="1.1" fill="#9EDCFF" />
+    <circle cx="136" cy="122" r="0.9" fill="#8EA4C0" />
+    <circle cx="188" cy="58" r="1" fill="#B9A5FF" />
+    <circle cx="718" cy="56" r="1" fill="#9EDCFF" />
+    <circle cx="786" cy="118" r="1.1" fill="#75E6DA" />
+    <circle cx="834" cy="68" r="0.9" fill="#B9A5FF" />
+    <circle cx="64" cy="182" r="0.9" fill="#75E6DA" />
+    <circle cx="842" cy="178" r="1" fill="#9EDCFF" />
+  </g>
+
+  <!-- Subtle Coordinate Crosshairs (+) -->
+  <path d="M86.5 90h7M90 86.5v7 M176.5 135h7M180 131.5v7 M716.5 135h7M720 131.5v7 M806.5 90h7M810 86.5v7 M446.5 185h7M450 181.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.52" />
+
+  <!-- Inner Technical Frame Border & Center Axis Ticks -->
+  <rect x="12" y="12" width="876" height="206" rx="3" fill="none" stroke="#3D5270" stroke-width="1" stroke-opacity="0.75" />
+  <g stroke="#6D86A8" stroke-width="1.2" stroke-opacity="0.8">
+    <line x1="450" y1="8" x2="450" y2="16" />
+    <line x1="450" y1="214" x2="450" y2="222" />
+    <line x1="8" y1="115" x2="16" y2="115" />
+    <line x1="884" y1="115" x2="892" y2="115" />
+  </g>
+
+  <!-- Angular Corner HUD Reticle Brackets -->
+  <g fill="none" stroke="#9EDCFF" stroke-width="1.6" stroke-opacity="0.85">
+    <path d="M 12 28 L 12 12 L 28 12" />
+    <path d="M 872 12 L 888 12 L 888 28" />
+    <path d="M 12 202 L 12 218 L 28 218" />
+    <path d="M 872 218 L 888 218 L 888 202" />
+  </g>
+
+  <!-- Top Telemetry Header Strip -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.4">
+    <text x="26" y="32" fill="#9EDCFF" fill-opacity="0.92">[ ORBITAL // SYSTEM.00 ]</text>
+    <line x1="228" y1="28" x2="686" y2="28" stroke="#2D405B" stroke-width="1" stroke-dasharray="3 5" />
+    <!-- Restrained Mission Status Indicator -->
+    <circle cx="708" cy="28" r="3" fill="#75E6DA" />
+    <circle cx="708" cy="28" r="5.6" fill="none" stroke="#75E6DA" stroke-width="0.85" stroke-opacity="0.5">
+      <animate attributeName="stroke-opacity" values="0.25;0.75;0.25" dur="4.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="874" y="32" text-anchor="end" fill="#8EA4C0">MISSION <tspan fill="#75E6DA">IN PROGRESS</tspan></text>
+  </g>
+  <line x1="24" y1="41" x2="876" y2="41" stroke="#26374E" stroke-width="1" />
+
+  <!-- ======================================================================= -->
+  <!-- CENTER ORBITAL EMBLEM & ELLIPTICAL TRAJECTORIES (BEHIND TITLE)          -->
+  <!-- ======================================================================= -->
+
+  <!-- Secondary Counter-Tilted Inner Orbit (Lavender Dashed) -->
+  <g transform="translate(450, 91) rotate(6)">
+    <ellipse cx="0" cy="0" rx="188" ry="25" fill="none" stroke="#B9A5FF" stroke-width="0.95" stroke-dasharray="3 5" stroke-opacity="0.34" />
+    <!-- Resting Waypoint Satellite Marker on Left Arc -->
+    <circle cx="-188" cy="0" r="3.8" fill="#B9A5FF" fill-opacity="0.2" />
+    <circle cx="-188" cy="0" r="1.9" fill="#B9A5FF" fill-opacity="0.9" />
+  </g>
+
+  <!-- Primary Tilted Outer Orbit (Icy Cyan) + Slow Orbiting Satellite -->
+  <g transform="translate(450, 91) rotate(-6)">
+    <ellipse cx="0" cy="0" rx="242" ry="31" fill="none" stroke="#9EDCFF" stroke-width="1.05" stroke-opacity="0.36" />
+    <!-- Subtle Apogee / Perigee Axis Ticks -->
+    <line x1="-247" y1="0" x2="-237" y2="0" stroke="#9EDCFF" stroke-width="1" stroke-opacity="0.55" />
+    <line x1="237" y1="0" x2="247" y2="0" stroke="#9EDCFF" stroke-width="1" stroke-opacity="0.55" />
+
+    <!-- Understated Satellite Travelling Smoothly Along Elliptical Orbit -->
+    <g>
+      <animateMotion
+        dur="28s"
+        repeatCount="indefinite"
+        path="M 0,0 A 242,31 0 1,1 -484,0 A 242,31 0 1,1 0,0"
+      />
+      <circle cx="242" cy="0" r="5.5" fill="#75E6DA" fill-opacity="0.22" />
+      <circle cx="242" cy="0" r="2.4" fill="#75E6DA" />
+      <circle cx="242" cy="0" r="1.1" fill="#F2F7FD" />
+    </g>
+  </g>
+
+  <!-- Soft Readability Vignette Shield Behind ORBITAL Title -->
+  <ellipse cx="450" cy="91" rx="138" ry="25" fill="url(#titleShield)" />
+
+  <!-- Delicate Flanking Telemetry Coordinates -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="9.5" letter-spacing="1.2" fill="#5D7494" fill-opacity="0.78">
+    <text x="164" y="94" text-anchor="end">NAV // 0x00</text>
+    <text x="736" y="94">ORB // +06.0°</text>
+  </g>
+
+  <!-- Prominent Centered ORBITAL Monospace Title (x=455.5 optically centers letter-spacing=11) -->
+  <text
+    x="455.5"
+    y="102"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+    font-size="34"
+    font-weight="700"
+    letter-spacing="11"
+    fill="#F4F8FE"
+  >ORBITAL</text>
+
+  <!-- Preserved Italic Tagline -->
+  <g>
+    <line x1="216" y1="143" x2="246" y2="143" stroke="#38506E" stroke-width="1" stroke-opacity="0.75" />
+    <text
+      x="450"
+      y="147"
+      text-anchor="middle"
+      font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+      font-size="14.5"
+      font-style="italic"
+      letter-spacing="0.3"
+      fill="#D6E4F6"
+    >Exploring ideas. Building projects. Growing through code.</text>
+    <line x1="654" y1="143" x2="684" y2="143" stroke="#38506E" stroke-width="1" stroke-opacity="0.75" />
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- MISSION-FOCUS INDICATORS (01 / EXPLORE & 02 / BUILD)                    -->
+  <!-- ======================================================================= -->
+
+  <!-- 01 / EXPLORE — Ideas & Experiments -->
+  <g transform="translate(106, 165)">
+    <rect x="0" y="0" width="330" height="40" rx="4" fill="url(#focusSurface)" stroke="#384B6E" stroke-width="1.05" />
+    <rect x="0" y="0" width="3.5" height="40" rx="1.5" fill="#B9A5FF" />
+    <path d="M 0 9 L 0 3.5 Q 0 0 3.5 0 L 9 0" fill="none" stroke="#B9A5FF" stroke-width="1.3" stroke-opacity="0.85" />
+    <text x="18" y="24.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#B9A5FF">01 / EXPLORE</text>
+    <line x1="120" y1="20.5" x2="138" y2="20.5" stroke="#465D80" stroke-width="1.1" />
+    <text x="150" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.2" fill="#F0F6FC">Ideas &amp; Experiments</text>
+    <circle cx="316" cy="10" r="2" fill="#B9A5FF" fill-opacity="0.8" />
+  </g>
+
+  <!-- 02 / BUILD — Projects & Code -->
+  <g transform="translate(464, 165)">
+    <rect x="0" y="0" width="330" height="40" rx="4" fill="url(#focusSurface)" stroke="#33536A" stroke-width="1.05" />
+    <rect x="0" y="0" width="3.5" height="40" rx="1.5" fill="#75E6DA" />
+    <path d="M 0 9 L 0 3.5 Q 0 0 3.5 0 L 9 0" fill="none" stroke="#75E6DA" stroke-width="1.3" stroke-opacity="0.85" />
+    <text x="18" y="24.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#75E6DA">02 / BUILD</text>
+    <line x1="108" y1="20.5" x2="128" y2="20.5" stroke="#3D5A73" stroke-width="1.1" />
+    <text x="140" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.2" fill="#F0F6FC">Projects &amp; Code</text>
+    <circle cx="316" cy="10" r="2" fill="#75E6DA" fill-opacity="0.8" />
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-labelledby="hdrTechTitle hdrTechDesc">
+  <title id="hdrTechTitle">[ SYS.02 // TECHNOLOGIES &amp; TOOLS ]</title>
+  <desc id="hdrTechDesc">Section header for SYS.02 // TECHNOLOGIES &amp; TOOLS</desc>
+
+  <defs>
+    <linearGradient id="hdrHull" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B131F" />
+      <stop offset="50%" stop-color="#0F1828" />
+      <stop offset="100%" stop-color="#12182C" />
+    </linearGradient>
+
+    <radialGradient id="hdrGlow" cx="50%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#75E6DA" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0F1828" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="hdrGrid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M 45 0 L 0 0 0 45" fill="none" stroke="#24354C" stroke-width="0.75" stroke-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Compact HUD Bar -->
+  <rect x="1" y="1" width="898" height="42" rx="6" fill="url(#hdrHull)" stroke="#2A3C55" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="42" rx="6" fill="url(#hdrGlow)" />
+  <rect x="8" y="6" width="884" height="32" rx="3" fill="url(#hdrGrid)" />
+  <rect x="8" y="6" width="884" height="32" rx="3" fill="none" stroke="#364B68" stroke-width="0.85" stroke-opacity="0.65" />
+
+  <!-- Center Top/Bottom Axis Ticks -->
+  <g stroke="#6D86A8" stroke-width="1.1" stroke-opacity="0.8">
+    <line x1="450" y1="1" x2="450" y2="6" />
+    <line x1="450" y1="38" x2="450" y2="43" />
+  </g>
+
+  <!-- Subtle Angular Outer Corner Brackets -->
+  <g fill="none" stroke="#9EDCFF" stroke-width="1.5" stroke-opacity="0.85">
+    <path d="M 8 15 L 8 6 L 17 6" />
+    <path d="M 883 6 L 892 6 L 892 15" />
+    <path d="M 8 29 L 8 38 L 17 38" />
+    <path d="M 883 38 L 892 38 L 892 29" />
+  </g>
+
+  <!-- Left & Right Telemetry Markers -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#5D7494" fill-opacity="0.88">
+    <text x="22" y="25.5">SEC // 02</text>
+    <circle cx="818" cy="22" r="2.2" fill="#75E6DA" fill-opacity="0.9" />
+    <text x="878" y="25.5" text-anchor="end">MOD.SYS</text>
+  </g>
+
+  <!-- Thin Horizontal Connector Lines & Crosshair Reticles -->
+  <line x1="98" y1="22" x2="140" y2="22" stroke="#2B3E58" stroke-width="1" stroke-dasharray="3 4" />
+  <path d="M144.5 22h7M148 18.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="156" y1="22" x2="263" y2="22" stroke="#3D5575" stroke-width="1.1" />
+  <circle cx="263" cy="22" r="2" fill="#75E6DA" />
+
+  <circle cx="637" cy="22" r="2" fill="#75E6DA" />
+  <line x1="637" y1="22" x2="744" y2="22" stroke="#3D5575" stroke-width="1.1" />
+  <path d="M748.5 22h7M752 18.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="760" y1="22" x2="802" y2="22" stroke="#2B3E58" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Centered Title Readout Frame -->
+  <rect x="263" y="8" width="374" height="28" rx="3.5" fill="#0B1220" fill-opacity="0.9" stroke="#37516B" stroke-width="1" />
+  <g fill="none" stroke="#75E6DA" stroke-width="1.3" stroke-opacity="0.85">
+    <path d="M 263 15 L 263 8 L 270 8" />
+    <path d="M 630 36 L 637 36 L 637 29" />
+  </g>
+
+  <!-- Section Heading Text -->
+  <text
+    x="450.9"
+    y="26.5"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+    font-size="13.5"
+    font-weight="700"
+    letter-spacing="1.8"
+    fill="#F2F7FD"
+  ><tspan fill="#9EDCFF">[ SYS.02</tspan> <tspan fill="#75E6DA">//</tspan> TECHNOLOGIES &amp; TOOLS <tspan fill="#9EDCFF">]</tspan></text>
+</svg>
+
