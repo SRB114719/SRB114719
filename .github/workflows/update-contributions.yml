@@ -1,0 +1,47 @@
+name: Update ORBITAL Contribution Telemetry
+
+on:
+  schedule:
+    # Once a day at 02:23 UTC (off-peak minute to avoid scheduler congestion)
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+# Only what is needed to commit the regenerated SVG back to the default branch.
+permissions:
+  contents: write
+
+concurrency:
+  group: orbital-contribution-telemetry
+  cancel-in-progress: false
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Contribution Telemetry SVG
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          # Built-in, auto-expiring token. Only used as a GraphQL fallback; never written to disk.
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/generate_contributions.py
+
+      - name: Commit only if the graph actually changed
+        run: |
+          if [ -z "$(git status --porcelain -- assets/telemetry/contribution-telemetry.svg)" ]; then
+            echo "Contribution telemetry unchanged - nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry/contribution-telemetry.svg
+          git commit -m "chore(telemetry): refresh contribution graph"
+          git push

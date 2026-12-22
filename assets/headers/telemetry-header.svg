@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="900" height="44" role="img" aria-labelledby="hdrTelTitle hdrTelDesc">
+  <title id="hdrTelTitle">[ SYS.03 // CONTRIBUTION TELEMETRY ]</title>
+  <desc id="hdrTelDesc">Section header for SYS.03 // CONTRIBUTION TELEMETRY</desc>
+
+  <defs>
+    <linearGradient id="hdrHull" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B131F" />
+      <stop offset="50%" stop-color="#0F1828" />
+      <stop offset="100%" stop-color="#12182C" />
+    </linearGradient>
+
+    <radialGradient id="hdrGlow" cx="50%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#75E6DA" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#B9A5FF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0F1828" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="hdrScan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9EDCFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#75E6DA" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#B9A5FF" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="hdrGrid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M 45 0 L 0 0 0 45" fill="none" stroke="#24354C" stroke-width="0.75" stroke-opacity="0.4" />
+    </pattern>
+
+    <clipPath id="hdrInnerClip">
+      <polygon points="12,6 888,6 892,10 892,34 888,38 12,38 8,34 8,10" />
+    </clipPath>
+
+    <clipPath id="hdrLineClip">
+      <rect x="148" y="20" width="604" height="4" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Compact Chamfered HUD Bar -->
+  <polygon points="6,1 894,1 899,6 899,38 894,43 6,43 1,38 1,6" fill="url(#hdrHull)" stroke="#2A3C55" stroke-width="1.2" />
+  <polygon points="6,1 894,1 899,6 899,38 894,43 6,43 1,38 1,6" fill="url(#hdrGlow)" />
+  <rect x="8" y="6" width="884" height="32" fill="url(#hdrGrid)" clip-path="url(#hdrInnerClip)" />
+  <polygon points="12,6 888,6 892,10 892,34 888,38 12,38 8,34 8,10" fill="none" stroke="#364B68" stroke-width="0.85" stroke-opacity="0.65" />
+
+  <!-- Center Top/Bottom Axis Ticks -->
+  <g stroke="#6D86A8" stroke-width="1.1" stroke-opacity="0.8">
+    <line x1="450" y1="1" x2="450" y2="6" />
+    <line x1="450" y1="38" x2="450" y2="43" />
+  </g>
+
+  <!-- Chamfered Angular Outer Corner Brackets -->
+  <g fill="none" stroke="#9EDCFF" stroke-width="1.5" stroke-opacity="0.85">
+    <path d="M 8 16 L 8 10 L 12 6 L 19 6" />
+    <path d="M 881 6 L 888 6 L 892 10 L 892 16" />
+  </g>
+  <g fill="none" stroke="#B9A5FF" stroke-width="1.5" stroke-opacity="0.85">
+    <path d="M 8 28 L 8 34 L 12 38 L 19 38" />
+    <path d="M 881 38 L 888 38 L 892 34 L 892 28" />
+  </g>
+
+  <!-- Left & Right Telemetry Markers -->
+  <g font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.1" fill="#5D7494" fill-opacity="0.88">
+    <text x="22" y="25.5">SEC // 03</text>
+    <circle cx="818" cy="22" r="2.2" fill="#75E6DA" fill-opacity="0.9">
+      <animate attributeName="fill-opacity" values="0.45;0.95;0.45" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <text x="878" y="25.5" text-anchor="end">MOD.ACT</text>
+  </g>
+
+  <!-- Thin Horizontal Connector Lines & Crosshair Reticles -->
+  <line x1="98" y1="22" x2="134" y2="22" stroke="#2B3E58" stroke-width="1" stroke-dasharray="3 4" />
+  <path d="M138.5 22h7M142 18.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="150" y1="22" x2="250" y2="22" stroke="#3D5575" stroke-width="1.1" />
+  <circle cx="250" cy="22" r="2" fill="#9EDCFF" />
+
+  <circle cx="650" cy="22" r="2" fill="#9EDCFF" />
+  <line x1="650" y1="22" x2="750" y2="22" stroke="#3D5575" stroke-width="1.1" />
+  <path d="M754.5 22h7M758 18.5v7" fill="none" stroke="#536B8A" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="766" y1="22" x2="802" y2="22" stroke="#2B3E58" stroke-width="1" stroke-dasharray="3 4" />
+
+  <!-- Restrained Scanning Highlight Along Connector Axis -->
+  <g clip-path="url(#hdrLineClip)">
+    <rect x="170" y="21.2" width="76" height="1.6" fill="url(#hdrScan)">
+      <animate attributeName="x" values="140;760" dur="10.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <!-- Centered Chamfered Title Readout Frame -->
+  <polygon points="254,8 646,8 650,12 650,32 646,36 254,36 250,32 250,12" fill="#0B1220" fill-opacity="0.92" stroke="#37516B" stroke-width="1" />
+  <g fill="none" stroke="#75E6DA" stroke-width="1.3" stroke-opacity="0.85">
+    <path d="M 250 17 L 250 12 L 254 8 L 260 8" />
+    <path d="M 640 36 L 646 36 L 650 32 L 650 27" />
+  </g>
+
+  <!-- Section Heading Text -->
+  <text
+    x="450.9"
+    y="26.5"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', 'Segoe UI Mono', Consolas, 'Liberation Mono', Menlo, monospace"
+    font-size="13.5"
+    font-weight="700"
+    letter-spacing="1.8"
+    fill="#F2F7FD"
+  ><tspan fill="#9EDCFF">[ SYS.03</tspan> <tspan fill="#B9A5FF">//</tspan> CONTRIBUTION TELEMETRY <tspan fill="#9EDCFF">]</tspan></text>
+</svg>

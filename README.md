@@ -61,6 +61,22 @@
 
 <div align="center">
   <img
+    src="assets/headers/telemetry-header.svg"
+    width="100%"
+    alt="[ SYS.03 // CONTRIBUTION TELEMETRY ]"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="assets/telemetry/contribution-telemetry.svg"
+    width="100%"
+    alt="GitHub contribution graph for SRB114719 over the last year, showing daily contribution intensity from low to high"
+  />
+</div>
+
+<div align="center">
+  <img
     src="assets/footer/orbital-footer.svg"
     width="100%"
     alt="ORBITAL // END OF TRANSMISSION — System Online | Mission Continues"
